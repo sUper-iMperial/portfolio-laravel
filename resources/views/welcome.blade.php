@@ -9,7 +9,7 @@
     <style>
         body { 
             font-family: 'Inter', sans-serif; 
-            background-color: #1a120b; /* Warna cokelat sangat tua agar warm */
+            background-color: #1a120b; 
         }
         .section-bg { position: relative; overflow: hidden; }
         .section-bg img { 
@@ -38,20 +38,49 @@
     </nav>
 
     <main>
-        <!-- Section 1: Hero -->
-        <section id="about" class="section-bg min-h-screen flex items-center px-6">
-            <img src="https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?q=80&w=1920" alt="">
-            <div class="max-w-6xl mx-auto w-full">
-                <p class="font-mono text-sm tracking-widest mb-4 uppercase text-amber-600 font-bold">Computer Science Student</p>
-                <h1 class="text-7xl md:text-9xl font-black mb-6 leading-none uppercase text-white">JUNIOR<br><span class="text-amber-700 italic font-light tracking-tighter">DEVELOPER</span></h1>
-                <p class="max-w-xl text-lg text-stone-400 leading-relaxed mb-10">
-                    Focused on Fullstack development. Building modern, high-performance web applications with a warm and minimalist aesthetic.
-                </p>
-                <div class="flex gap-6">
-                    <a href="https://github.com/sUper-iMperial/himti-bootcamp-finpro" target="_blank" class="px-8 py-4 bg-amber-600 text-black font-bold uppercase text-xs tracking-widest hover:bg-amber-500 transition shadow-xl shadow-amber-900/20">Latest Project</a>
-                </div>
+        
+<section id="about" class="section-bg min-h-screen flex items-center px-6">
+    <img src="https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?q=80&w=1920" alt="">
+    <div class="max-w-6xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        
+        <!-- Bagian Foto -->
+        <div class="flex justify-center md:justify-start order-2 md:order-1">
+            <div class="relative">
+                <!-- Bingkai Foto Estetik -->
+                <div class="absolute -inset-4 border-2 border-amber-600/30 rounded-2xl rotate-3"></div>
+                <div class="absolute -inset-4 border-2 border-white/10 rounded-2xl -rotate-3"></div>
+                
+                <img src="{{ asset('images/profile.jpg') }}" alt="Raymond Matius Siahaan" 
+                     class="relative w-64 h-80 md:w-80 md:h-[450px] object-cover rounded-xl shadow-2xl grayscale hover:grayscale-0 transition-all duration-700 border border-white/20">
             </div>
-        </section>
+        </div>
+
+        <!--  Teks -->
+        <div class="order-1 md:order-2">
+            <p class="font-mono text-sm tracking-widest mb-4 uppercase text-amber-600 font-bold">About Me</p>
+            <h1 class="text-5xl md:text-7xl font-black mb-2 text-white leading-none uppercase">
+                RAYMOND MATIUS <br> <span class="text-amber-700 italic font-light tracking-tighter">SIAHAAN</span>
+            </h1>
+            <p class="text-xl text-amber-500 font-bold mb-6 tracking-wide uppercase italic">
+                Junior Developer / Computer Science Student
+            </p>
+            <p class="max-w-xl text-lg text-stone-400 leading-relaxed mb-10">
+                Hi! I am a junior developer currently pursuing my degree in Computer Science. 
+                I specialize in building web applications using the Laravel and other ecosystems. 
+                
+            </p>
+            <div class="flex gap-6">
+                <a href="#projects" class="px-8 py-4 bg-amber-600 text-black font-bold uppercase text-xs tracking-widest hover:bg-amber-500 transition shadow-xl shadow-amber-900/20">
+                    My Works
+                </a>
+                <a href="https://github.com/sUper-iMperial" target="_blank" class="px-8 py-4 border border-amber-600/30 text-amber-500 font-bold uppercase text-xs tracking-widest hover:bg-amber-600 hover:text-black transition">
+                    GitHub
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
 
         <!-- Section 2: Skills -->
         <section id="skills" class="section-bg py-32 px-6 border-t border-amber-900/20">

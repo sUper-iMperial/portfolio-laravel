@@ -9,7 +9,7 @@ class ProjectController extends Controller
 {
     public function index()
     {
-        $projects = Project::all(); // Mengambil data dari tabel projects
+        $projects = Project::all(); 
         return view('welcome', compact('projects'));
     }
 }
